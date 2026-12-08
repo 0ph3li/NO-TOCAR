@@ -1,0 +1,102 @@
+/* ═══════════════════════════════════════════════════════════════
+   NO TOCAR — in care
+   concept, design & code by ghostly.grl ♥
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ═══════════ 01 head — one very large number ═══════════ */
+.ih { position: relative; min-height: 100svh; background: var(--y); padding: 92px var(--pad) 0; overflow: hidden; display: flex; flex-direction: column; }
+.ih-org { font-size: clamp(22px, 2.6vw, 44px); font-weight: 500; line-height: .98; letter-spacing: -.045em; }
+.ih-meta { position: absolute; right: var(--pad); top: 92px; text-align: right; font-size: clamp(16px, 1.7vw, 28px); line-height: 1.05; letter-spacing: -.035em; }
+
+.ih-an { position: absolute; z-index: 3; left: 40%; top: 54px; width: min(26vw, 50svh); }
+.ih-im { aspect-ratio: 4 / 3; }
+
+.ih-big { position: relative; z-index: 2; margin-top: auto; display: flex; align-items: baseline; gap: .04em; line-height: .76; letter-spacing: -.075em; padding-bottom: .06em; }
+.ih-num { display: flex; font-size: min(44vw, 78svh); font-weight: 500; font-variant-numeric: tabular-nums; }
+.ih-w { font-size: min(9.4vw, 17svh); font-weight: 700; letter-spacing: -.06em; margin-left: .2em; }
+
+/* digits roll in like a counter */
+.roll { display: block; height: .84em; overflow: hidden; }
+.roll > span { display: block; will-change: transform; }
+.roll > span > i { display: block; height: .84em; line-height: .84; font-style: normal; }
+
+.ih-txt { position: absolute; z-index: 4; right: var(--pad); bottom: clamp(28px, 4vw, 60px); width: min(30vw, 400px); display: grid; gap: 18px; }
+.ih-txt > p { font-size: clamp(16px, 1.45vw, 23px); font-weight: 600; line-height: 1.12; letter-spacing: -.03em; }
+.ih-data { color: var(--r); border-top: 1px solid currentColor; padding-top: 10px; }
+
+/* ═══════════ 02 on the walkway ═══════════ */
+.iw { position: relative; background: var(--y); padding: clamp(70px, 8vw, 130px) var(--pad) clamp(80px, 9vw, 150px); }
+.iw-hd { display: grid; grid-template-columns: 1.3fr 1fr; align-items: end; gap: 30px; padding-bottom: clamp(20px, 2.4vw, 38px); margin-bottom: clamp(20px, 2.4vw, 38px); border-bottom: 1.5px solid var(--ink); }
+.iw-hd h2 { font-size: clamp(44px, 7.4vw, 124px); font-weight: 600; line-height: .86; letter-spacing: -.06em; }
+.iw-hd p { font-size: clamp(15px, 1.3vw, 20px); line-height: 1.18; max-width: 40ch; justify-self: end; }
+.iw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(10px, 1.4vw, 22px); }
+.iw-grid .card { cursor: none; text-align: left; width: 100%; font: inherit; letter-spacing: inherit; }
+.iw-grid .card.is-hit { outline: 3px solid var(--ink); outline-offset: 5px; }
+
+/* ═══════════ 03 quarantine — the line-up ═══════════ */
+.iq { position: relative; background: var(--g-d); color: var(--cream); padding: clamp(80px, 9vw, 150px) var(--pad) clamp(60px, 6vw, 100px); overflow: hidden; }
+.iq::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 14px; background: repeating-linear-gradient(-45deg, var(--y) 0 18px, var(--ink) 18px 36px); }
+.iq-hd { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; padding-bottom: clamp(20px, 2.4vw, 38px); border-bottom: 1.5px solid currentColor; }
+.iq-hd h2 { font-size: clamp(56px, 13vw, 220px); font-weight: 600; line-height: .8; letter-spacing: -.065em; }
+.iq-closed { text-align: right; font-size: clamp(18px, 1.95vw, 31px); font-weight: 700; line-height: 1.02; letter-spacing: -.035em; color: var(--g-neon); }
+.iq-list { margin-top: clamp(24px, 3vw, 46px); font-size: clamp(20px, 2.7vw, 44px); font-weight: 700; line-height: 1.14; letter-spacing: -.04em; }
+.iq-list span { transition: color .2s, opacity .2s; }
+.iq-list span::after { content: ' / '; font-weight: 400; color: var(--g-neon); }
+.iq-list span:last-child::after { content: '.'; }
+.iq-list:hover span { opacity: .32; }
+.iq-list:hover span:hover { opacity: 1; color: var(--y); }
+.iq-foot { margin-top: clamp(30px, 4vw, 60px); color: var(--g-neon); }
+
+/* ═══════════ 04 next out ═══════════ */
+.io { position: relative; background: var(--y); padding: clamp(80px, 9vw, 150px) var(--pad) clamp(70px, 7vw, 120px); overflow: hidden; min-height: 120svh; }
+.io-an { position: absolute; z-index: 1; right: 12vw; top: 6%; width: min(15vw, 240px); }
+.io-im { aspect-ratio: 3 / 4; }
+.io-k { position: relative; z-index: 2; color: var(--r); }
+.io-big { position: relative; z-index: 2; margin-top: 14px; font-size: min(21vw, 340px); font-weight: 500; line-height: .82; letter-spacing: -.075em; font-variant-numeric: tabular-nums; white-space: nowrap; mix-blend-mode: multiply; }
+.io-big i { font-style: normal; font-size: .36em; font-weight: 700; letter-spacing: -.04em; color: var(--r); margin-left: .04em; }
+.io-h { position: relative; z-index: 2; margin-top: .3em; font-size: clamp(34px, 4.6vw, 76px); font-weight: 700; line-height: .9; letter-spacing: -.055em; }
+.io-list { position: relative; z-index: 2; margin-top: clamp(50px, 8vw, 140px); width: min(100%, 860px); padding-top: 18px; border-top: 1.5px solid var(--ink); }
+.io-list .tl-r { grid-template-columns: 5ch 1fr; }
+.io-list .pill { margin-top: clamp(24px, 3vw, 44px); }
+
+/* ═══════════ the guest file ═══════════ */
+.file-bg { position: fixed; inset: 0; z-index: 90; background: rgba(12, 58, 27, .55); opacity: 0; pointer-events: none; transition: opacity .4s; }
+.file {
+  position: fixed; z-index: 100; top: 0; right: 0; bottom: 0; width: min(560px, 100vw);
+  background: var(--y); color: var(--ink); padding: 22px clamp(18px, 2vw, 30px) 28px;
+  overflow-y: auto; overscroll-behavior: contain;
+  transform: translateX(102%); transition: transform .6s cubic-bezier(.7, 0, .2, 1);
+  display: flex; flex-direction: column;
+}
+body.has-file .file { transform: none; }
+body.has-file .file-bg { opacity: 1; pointer-events: auto; }
+.file-x { align-self: flex-end; font-size: 16px; font-weight: 700; letter-spacing: -.03em; border-bottom: 1.5px solid currentColor; cursor: none; }
+.file-k { color: var(--r); margin-top: 6px; }
+.file-n { font-size: clamp(60px, 7vw, 108px); font-weight: 500; line-height: .82; letter-spacing: -.07em; margin-top: 8px; }
+.file-sp { font-size: clamp(26px, 2.6vw, 40px); font-weight: 700; line-height: .95; letter-spacing: -.05em; margin-top: 12px; }
+.file-lat { font-style: italic; font-size: 16px; margin-top: 4px; }
+.file-ph { position: relative; display: block; margin-top: 18px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 50% 50% 8% 8% / 30% 30% 6% 6%; flex: none; }
+.file-ph .slot { position: absolute; inset: 0; }
+.file-rows { margin-top: 18px; color: var(--r); border-top: 1px solid currentColor; padding-top: 8px; }
+.file-rows .raw-row b { text-align: right; max-width: 62%; }
+.file-lk { margin-top: 20px; color: var(--r); }
+.file-look { margin-top: 6px; font-size: clamp(19px, 1.7vw, 26px); font-weight: 600; line-height: 1.1; letter-spacing: -.035em; }
+.file-rule { margin-top: auto; padding-top: 26px; font-size: clamp(44px, 5vw, 76px); font-weight: 700; line-height: .82; letter-spacing: -.07em; }
+
+@media (max-width: 860px) {
+  .ih { padding-top: 76px; }
+  .ih-meta { top: 76px; }
+  .ih-an { left: 8%; top: 24%; width: 84vw; }
+  .ih-big { flex-wrap: wrap; margin-top: 70vw; }
+  .ih-num { font-size: 58vw; }
+  .ih-w { font-size: 16vw; margin: .1em 0 0; }
+  .ih-txt { position: relative; right: auto; bottom: auto; width: 100%; margin: 26px 0 30px; }
+  .iw-hd { grid-template-columns: 1fr; }
+  .iw-hd p { justify-self: start; }
+  .iw-grid { grid-template-columns: 1fr 1fr; }
+  .iq-hd { flex-direction: column; align-items: flex-start; }
+  .iq-closed { text-align: left; }
+  .io { min-height: 0; }
+  .io-an { position: relative; right: auto; top: auto; width: 70vw; margin: 0 0 20px auto; }
+  .io-big { font-size: 25vw; }
+}

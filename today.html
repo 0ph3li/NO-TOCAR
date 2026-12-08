@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  NO TOCAR — a wildlife recovery house & field school.       │
+  │  ruta 12, km 1637 · puerto iguazú · misiones · argentina    │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today — NO TOCAR</title>
+  <meta name="description" content="the day of the house, hour by hour, on misiones time. dawn round at 05.40, gates at 07.30, owls at 21.00.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=DM+Mono:wght@400;500&family=Reenie+Beanie&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/today.css">
+</head>
+<body class="is-loading" data-page="today">
+
+  <!-- ═══════════ loader: please lower your voice. the noise drops to zero, then three panels lift ═══════════ -->
+  <div class="ld" aria-hidden="true">
+    <i class="ld-p"></i><i class="ld-p"></i><i class="ld-p"></i>
+    <div class="ld-in">
+      <p class="ld-k">please lower your voice.</p>
+      <div class="ld-bars"></div>
+      <p class="ld-n"><b class="ld-db">96</b> dB</p>
+    </div>
+  </div>
+
+  <!-- cursor: a ring that fills while you stay still -->
+  <div class="cur" aria-hidden="true"><i class="cur-ring"></i><span class="cur-l"></span></div>
+
+  <!-- ═══════════ header ═══════════ -->
+  <header class="hd">
+    <a class="hd-logo" href="index.html" data-cur="home">No Toc<i>a</i>r</a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="in-care.html" data-cur="who's in">In c<i>a</i>re</a>
+      <a class="is-here" href="today.html" data-cur="you are here">Tod<i>a</i>y</a>
+      <a href="field-school.html" data-cur="for kids">Field s<i>c</i>hool</a>
+      <a href="released.html" data-cur="gone">Rele<i>a</i>sed</a>
+      <a href="visit.html" data-cur="come quietly">V<i>i</i>sit</a>
+    </nav>
+    <p class="hd-clock"><span class="js-clock">00:00</span> in misiones · <b class="js-open">closed</b></p>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ 01 head (ref: Mercat "Dc14" — the date very large, the hour on top) ═══════════ -->
+    <section class="th" data-ground="yellow">
+      <p class="th-day" aria-hidden="true"><span class="js-day">Tu08</span></p>
+      <p class="th-org">House<br>progr<i>a</i>mme<br>of the d<i>a</i>y</p>
+      <p class="th-meta"><span class="js-weekday">Tuesday</span><br><span class="js-date">8 december</span><br>misiones time</p>
+
+      <div class="th-an">
+        <div class="shy" data-shy="1">
+          <span class="slot slot--png th-im" data-img="TODAY/head-howler.png" data-note="DRAWING · howler monkey howling, mouth open, cut out on transparent"></span>
+        </div>
+      </div>
+
+      <h1 class="th-clock" aria-label="the time in misiones"><span class="js-clock-h">00</span><i>.</i><span class="js-clock-m">00</span><b>h</b></h1>
+
+      <div class="th-now">
+        <p class="mono">right now</p>
+        <p class="th-what js-what">Siesta. Everyone.</p>
+        <a class="pill js-tonow" href="#now" data-cur="scroll the day">Go to now ↓</a>
+      </div>
+    </section>
+
+    <!-- ═══════════ 02 the day: the hour stays, the sun crosses, you scroll from dawn to the owls ═══════════ -->
+    <section class="td" data-ground="dark">
+      <div class="td-sky" aria-hidden="true"><i class="td-sun"></i></div>
+
+      <div class="td-in">
+        <div class="td-left">
+          <p class="td-time" aria-hidden="true"><span class="roll"></span><span class="roll"></span><i>.</i><span class="roll"></span><span class="roll"></span><b>h</b></p>
+          <p class="mono td-where"></p>
+          <p class="mono td-who"></p>
+        </div>
+        <div class="td-list js-day-list"></div>
+      </div>
+
+      <div class="td-an td-an--1"><div class="shy" data-shy="1"><span class="slot slot--png" data-img="TODAY/hummingbird.png" data-note="DRAWING · hummingbird hovering, side view, cut out on transparent"></span></div></div>
+      <div class="td-an td-an--2"><div class="shy" data-shy=".7"><span class="slot slot--png" data-img="TODAY/siesta.png" data-note="DRAWING · any animal asleep on a branch, cut out on transparent"></span></div></div>
+      <div class="td-an td-an--3"><div class="shy" data-shy="1"><span class="slot slot--png" data-img="TODAY/owl.png" data-note="DRAWING · owl, front view, eyes open, cut out on transparent"></span></div></div>
+    </section>
+
+    <!-- ═══════════ 03 small print ═══════════ -->
+    <section class="tr" data-ground="yellow">
+      <h2 class="tr-h">If it r<i>a</i>ins,<br>everything happens<br>anyw<i>a</i>y. Wetter.</h2>
+      <div class="tr-cols">
+        <div><p class="mono">late?</p><p>The animals keep the timetable, not us. If the howlers start at 09.26, that was the 09.30.</p></div>
+        <div><p class="mono">with children?</p><p>Field school is at 08.00h and 15.30h. Everything else on the walkway is open to them too, in a whisper.</p><a class="pill" href="field-school.html" data-cur="ages 6–12">Field school →</a></div>
+        <div><p class="mono">after 18.30h?</p><p>No. The night belongs to the ones who are awake in it. You can read about it here and that is all.</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ footer / visit (ref: Mercat "34 Ed." poster foot) ═══════════ -->
+  <footer class="ft" data-ground="dark">
+    <div class="ft-an">
+      <div class="shy" data-shy="1">
+        <span class="slot slot--png ft-im" data-img="HOME/visit-birds.png" data-note="DRAWING · two small birds on a bare branch, naturalist plate, cut out on transparent"></span>
+      </div>
+    </div>
+
+    <p class="ft-big">Come<br>qu<i>i</i>etly.</p>
+
+    <div class="ft-cols">
+      <div><p class="mono">hours</p><p>Every day, 07.30h – 18.30h.<br>Last entry 17.00h.</p></div>
+      <div><p class="mono">where</p><p>Ruta 12, km 1637<br>Puerto Iguazú, Misiones, Argentina</p></div>
+      <div><p class="mono">pages</p><p><a href="in-care.html">In care</a> · <a href="today.html">Today</a> · <a href="field-school.html">Field school</a><br><a href="released.html">Released</a> · <a href="visit.html">Visit</a></p></div>
+      <div><p class="mono">your record</p><p>Touch attempts: <b class="js-touch">0</b>.<br><span class="js-touch-s">Thank you.</span></p></div>
+    </div>
+
+    <div class="ft-bot">
+      <span>© <span class="js-year">2026</span> no tocar · they are not staying</span>
+      <span class="stampc stampc--s" aria-hidden="true"><b>NT</b></span>
+      <span class="ft-sign">ghostly.grl ♥</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/today.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( o.o )   the cat is watching the birds.
+        > ^ <    the cat is not touching the birds.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->
